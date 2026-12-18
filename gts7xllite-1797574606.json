@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": 1797574606,
+    "type": "UNOFFICIAL",
+    "version": "24.0",
+    "files": [
+      {
+        "filename": "lineage-24.0-20261218-UNOFFICIAL-gts7xllite.zip",
+        "sha256": "2b5a7e47a2e0ed2f9a5c47f4ca9012edcdd07242dcdf5f399ec0368b0e751a76",
+        "size": 1664369741,
+        "url": "https://github.com/Blitzhagen/android_device_samsung_gts7xllite/releases/download/lineage-24.0-20261218/lineage-24.0-20261218-UNOFFICIAL-gts7xllite.zip",
+        "os_sdk_level": 37,
+        "os_patch_level": "2026-12-01"
+      }
+    ]
+  }
+]
